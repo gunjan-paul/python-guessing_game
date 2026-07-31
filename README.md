@@ -13,9 +13,9 @@ A simple Python game where the player guesses a randomly generated number betwee
 - Random number generation
 - User input
 - Guess checking
+- Attempt Counter
 
 ## Future improvements
 
 - Add hints for higher/lower guesses
-- Add attempt counter
 - Add difficulty levels
