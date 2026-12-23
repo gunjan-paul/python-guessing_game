@@ -13,7 +13,10 @@ A simple Python game where the player guesses a randomly generated number betwee
 - Random number generation
 - User input
 - Guess checking
-- Attempt Counter
+- Attempt counter
+- Replay functionality
+- New random number for each round
+- Input validation for replay responses
 
 ## Future improvements
 
