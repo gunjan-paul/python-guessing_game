@@ -20,5 +20,4 @@ A simple Python game where the player guesses a randomly generated number betwee
 
 ## Future improvements
 
-- Add hints for higher/lower guesses
 - Add difficulty levels
